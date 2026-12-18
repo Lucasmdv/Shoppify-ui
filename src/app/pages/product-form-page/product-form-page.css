@@ -1,0 +1,8 @@
+app-back-button {
+    display: block;
+    margin: 1rem;
+    position: sticky;
+    top: 12px;
+    margin: 1rem;
+    z-index: 1000;
+}
